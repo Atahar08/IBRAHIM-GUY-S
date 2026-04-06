@@ -1,0 +1,7 @@
+{
+  "name": "IBRAHIM & GUY'S - Premium Men's Grooming Salon",
+  "description": "Premium men's grooming salon in Chittagong, Bangladesh, featuring AI-powered booking, luxury services, and a modern barbershop experience.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
